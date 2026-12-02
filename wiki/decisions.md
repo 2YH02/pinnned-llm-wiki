@@ -123,7 +123,7 @@ verified: 2026-12-02
 
 ## D-012. 아이폰 초대 웹은 앱 열기·설치/업데이트·웹 참여를 선택하게 한다 (2026-12-02)
 
-- 결정: 아이폰 웹의 유효한 초대 링크 진입에서 로그인 전에 선택형 팝업을 표시한다. 앱 내부·Android·PC·아이패드는 제외한다.
+- 결정: 아이폰 웹의 유효한 초대 링크 진입에서 로그인 전에 선택형 팝업을 표시한다. 앱 내부에서는 기존 참여 흐름을 유지한다.
 - 이유: 앱 설치 여부를 추측한 자동 스토어 이동 없이 앱 실행·설치·웹 참여 경로를 각각 제공한다.
 - 출처: [fe#194](https://github.com/mash-up-kr/Pinnned/pull/194)의 `wiki:` 줄·본문, `fe:src/features/invite-app-prompt/ui/InviteAppPrompt.tsx`.
 - 영향: Q24의 아이폰 초대 진입 범위를 정한다. 일반 모바일 웹 진입·Android 적용은 Q24에 남긴다. 상세 규칙은 [invite-app](product/invite-app.md)에 둔다.

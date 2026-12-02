@@ -49,6 +49,7 @@ BE에서 제품 동작(`tripphoto/trip` `tripphoto/party` `tripphoto/user`)을 �
 | [system/analytics.md](system/analytics.md) | `shared/api/analytics*.ts` `shared/api/google-analytics.ts` `shared/api/remote-config.ts` `entities/travel-pot/lib/invite-tracking.ts` `trackEvent` 호출부 | 이벤트 이름·시점, GA4, signup_completed, 초대 공유·열림, app_platform, 초대코드 미전송, Firebase, Remote Config, A/B 테스트 |
 | [system/notion-sources.md](system/notion-sources.md) | 노션 문서를 근거로 쓰려 할 때 | 근거로 쓰는 쪽, 이유만 참고하는 쪽, 낡은 API 가이드, `notion:` ID |
 | [system/infra.md](system/infra.md) | 배포·호스팅·봇 | FE·BE·썸네일·봇이 도는 곳 |
+| [system/app.md](system/app.md) | 앱 WebView·딥링크·로그인 복귀·앱 설치 연결을 바꿀 때 | 앱 레포, 운영 웹, 스킴, User-Agent, App Store, 지원 버전, Android 출시 확인 |
 | [design/figma-baseline.md](design/figma-baseline.md) | Figma URL을 받았을 때 | 최종 페이지 하나만 기준, 영역별 노드, 미수집 패널, 레거시 디자인 시스템 |
 | [log.md](log.md) | 위키를 갱신할 때 | 수집·수정 기록 |
 
