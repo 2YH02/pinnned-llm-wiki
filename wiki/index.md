@@ -22,6 +22,7 @@ verified: 2026-11-27
 | 쪽 | FE 경로 | 키워드 |
 | --- | --- | --- |
 | [product/auth-onboarding.md](product/auth-onboarding.md) | `pages/landing` `pages/login-callback` `pages/signup` `features/auth` `features/onboarding` | 로그인, 회원가입, 닉네임, 아바타, 권한 팝업, 로딩 |
+| [product/invite-app.md](product/invite-app.md) | `features/invite-app-prompt` `pages/pot-join` `app/routes/i.$code` `app/routes/pot-start` | 아이폰 초대 웹, 앱 열기, 설치·업데이트, 웹 참여, Q24 |
 | [product/pot.md](product/pot.md) | `pages/pot-start` `pages/pot-create` `pages/pot-join` `widgets/pot-dropdown` `entities/travel-pot` `pages/my-page`(팟 편집) | 팟 생성, 초대코드 6자리, 정원 6명, 티켓, 팟 전환, 팟 삭제·나가기, 팟장 |
 | [product/map.md](product/map.md) | `pages/map-google` `widgets/travel-map-google` `entities/region` | 줌 단계, 대표 키워드, 동률, 핀, 툴팁, 바텀시트, 첫 진입 가이드 |
 | [product/record-upload.md](product/record-upload.md) | `features/travel-record` `entities/photo` | 키워드 선택, 사진 선택, 코멘트, 미리보기, 업로드 완료 |
